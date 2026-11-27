@@ -1,0 +1,34 @@
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3px;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.game-board {
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 1 / 1;
+    display: grid;
+}
+
+.cell {
+    width: 100%;
+    height: 100%;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.dead-cell {
+    background-color: gray;
+}
+
+.living-cell {
+    background-color: yellow;
+}
